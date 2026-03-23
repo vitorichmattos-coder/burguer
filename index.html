@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+        integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/styles/output.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet" />
+    <title>Vm burguer</title>
+</head>
+
+<body>
+    <!-- começo do header -->
+    <header class="w-120 h-[420px] bg-zinc-900 bg-home bg-cover bg-center ">
+        <div class="w-full h-full flex flex-col justify-center items-center">
+            <img src="/assets/hamb-1.png" alt="logo VMburguer"
+                class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-300">
+            <h1 class="text-4xl font-bold mt-4 mb-2 text-white">VM Burguer</h1>
+
+            <span class="text-white font-medium">Rua José,112 jd Julio,Barueri, SP</span>
+
+            <div class="bg-green-600 px-4 py-1 rounded-lg mt-5 " id="date-span">
+                <span class="text-white font-medium ">Seg á Dom - 18:00 às 22:00</span>
+
+            </div>
+
+
+
+        </div>
+    </header>
+
+    <!-- fim do header -->
+    <h2 class=" md:text-3xl   text-2xl font-bold mt-9 mb -6 text-center">Conheça o nosso cardápio</h2>
+
+    <!-- inicio menu -->
+    <div class="" id="menu">
+
+        <main class="grid grid-cols-1 md:grid-cols-2  "
+            style="margin: auto auto;max-width: 90rem; margin-top: 40px;   ">
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px; border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-1.png" alt="Hamburguer1 smach"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300 m-3  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Smach</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class=" m-3  flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$25,00</p>
+                        <button data-name="Hamburguer Smach" data-price="25,00"
+                            class=" mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-2.png" alt="Hamburguer1 Duplo"
+                    class="w-28 h-28 rounded-md m-3 hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Duplo</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$35,00</p>
+                        <button data-name="hamburguer duplo" data-price="35,00"
+                            class=" mt-6 m-2  add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-3.png" alt="Hamburguer1 chesse"
+                    class=" w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Chesse</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$28,00</p>
+                        <button data-name="hamburguer chesse" data-price="28,00"
+                            class=" mt-4 m-3 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-4.png"
+                    alt="Hamburguer Chicken - succulent chicken burger with  melted cheese, fresh lettuce and tomato on buttered round bread"
+                    class="w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Chicken</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$20,00</p>
+                        <button data-name="hamburguer chicken" data-price="20,00"
+                            class=" mt-4 m-3 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-5.png" alt="Hamburguer1 salad"
+                    class="w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Salad</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$22,00</p>
+                        <button data-name="hamburguer salad" data-price="22,00"
+                            class=" mt-4 m-3 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-6.png" alt="Hamburguer1 Rib"
+                    class="w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Rib</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$40,00</p>
+                        <button data-name="hamburguer rib" data-price="40,00"
+                            class=" mt-4 m-3 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-7.png" alt="Hamburguer1 Onion"
+                    class="w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Onion</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$40,00</p>
+                        <button data-name="hamburguer onion" data-price="40,00"
+                            class=" m-3 mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 2px solid #6f6f6f;" class="  mt-4  flex">
+
+                <img src="/assets/hamb-8.png" alt="Hamburguer1 Vegetarian"
+                    class="w-28 m-3 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Hamburguer Vegetarian</p>
+                    <p class="text-sm">Hambúrguer suculento de carne bovina, queijo derretido, alface fresca e tomate,
+                        servido no pão redondo selado na manteiga</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$20,00</p>
+                        <button data-name="hamburguer vegetarian" data-price="20,00"
+                            class=" m-3 mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+        </main>
+
+
+        <div class=" px-2 py-2" style="margin: auto auto; max-width: 90rem ; ">
+            <h2 class=" mt-4  text-3xl  font-bold">
+                Bebidas
+            </h2>
+        </div>
+        <!-- começo grid bebidas -->
+        <div id="menu" class="grid grid-cols-1 md:grid-cols-3 mb-10  "
+            style="margin: auto auto;max-width: 90rem; margin-top: 40px; margin-bottom: 40px;   ">
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 1px solid #6f6f6f " class="  mt-4  flex">
+
+                <img src="/assets/refri-2.png" alt="guaraná antartica"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Guaraná Antarctica</p>
+                    <p class="text-sm">Refrigerante sabor guaraná, gelado e refrescante</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$5,00</p>
+                        <button data-name="guaraná antartica" data-price="5,00"
+                            class=" mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+
+
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 1px solid #6f6f6f " class="  mt-4  flex">
+
+                <img src="/assets/refri-1.png" alt="coca-cola"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Coca-Cola</p>
+                    <p class="text-sm">Refrigerante sabor cola, gelado e refrescante</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$5,00</p>
+                        <button data-name="coca-cola" data-price="5,00"
+                            class=" mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+
+            <!-- começo protudo item -->
+
+            <div style="margin: 20px;border: 1px solid #6f6f6f " class="  mt-4  flex">
+
+                <img src="/assets/refri-2.png" alt="guaraná antartica"
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 duration-300  ">
+                <div class="" style="margin-left: 10px;">
+                    <p class="font-bold ">Guaraná Antarctica</p>
+                    <p class="text-sm">Refrigerante sabor guaraná, gelado e refrescante</p>
+
+
+
+                    <div class="flex items-center gap-2 justify-between ">
+                        <p class="font-bold text-lg mt-3">R$5,00</p>
+                        <button data-name="guaraná antartica" data-price="5,00"
+                            class=" mt-4 add-to-cart-btn px-5 bg-gray-900 rounded">
+                            <i class="fa fa-cart-plus text-lg  text-white"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+            <!-- fim protudo item -->
+
+        </div>
+        <!-- fim grid bebidas -->
+
+
+    </div>
+
+    <!-- fim menu -->
+
+    <!-- modal card -->
+    <div id="cartModal" class="bg-black/80 w-full h-full fixed top-0 left-0 z-[99] items-center justify-center hidden ">
+
+        <div id="car" style=" overflow:auto  ; padding: 20px; min-width: 200px; max-height: 60%;  " class="bg-white rounded-md car   ">
+            <h2 class="text-center font-bold tex-2xl mb-2">Meu Carrinho</h2>
+
+
+            <div id="card-itens" class="flex justify-between mb-2 flex-col"> </div>
+
+            <p class="font-bold" style="margin-bottom: 8px;">Total: R$ <span id="cart-total"></span></p>
+
+            <p class="font-bold">Endereço da Entrega: </p>
+
+            <input placeholder="Digite seu endereço completo" class="w-full border-3 rounded my-3" style="padding: 5px; margin-top:6px ;
+            margin-bottom: 12px" id="address">
+
+            <p id="addAlerta" class=" hidden" style="color: red;">Digite seu endereço completo !</p>
+
+            <div class="flex items-center justify-between mt-5 w-full">
+                <button id="close-modal-btn" class="px-4 py-2  font-bold rounded mr-2">Fechar</button>
+                <button id="checkout-btn" class="px-4 py-2 bg-green-600 text-white rounded">Finalizar Pedido</button>
+
+
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+    <!-- fim modal card -->
+
+
+
+
+    <!-- button card footer -->
+    <footer class=" shadow-sm w-full bg-red-500 py-2 fixed bottom-0 z-40  flex justify-center items-center">
+        <button id="card-btn" class=" gap-2 flex items-center text-white  font-bold">
+            (<span id="cart-count">0</span>)
+            Veja Seu Carrinho
+            <i class="fa fa-cart-plus text-lg text-white"></i>
+        </button>
+    </footer>
+
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <!--  fim button card footer -->
+    <script src="/script.js"></script>
+
+</body>
+
+</html>
