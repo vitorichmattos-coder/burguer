@@ -8,6 +8,7 @@ const closeModalBtn = document.getElementById("close-modal-btn");
 const checkoutBtn = document.getElementById("checkout-btn");
 const campoAddress = document.getElementById("address");
 const addAlerta = document.getElementById("addAlerta");
+ 
 
 let cart = [];
 
